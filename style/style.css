@@ -1,0 +1,68 @@
+body {
+    background-color: aqua;
+
+        }
+.Titulo {
+    width: auto;
+    height: 100px;
+    background-color: red;
+    }
+    h1 {
+        color: white;
+        font-size: 60px;
+        text-align: center;
+    }
+    .contenedor {
+       display: flex;
+
+    }
+    .elemento {
+        width: 25%;
+    }
+    .cajauno {
+        display: flex;
+    }
+    .CAJA1 {
+        width: 50%;
+        height: 500px;
+        background-color: green;
+    }
+    .caja1 {
+        color: white;
+        font-size: 40px;
+        text-align: center;
+    }
+    .CAJA2 {
+        width: 50%;
+        height: 500px;
+        background-color: skyblue;
+    }
+    .caja2 {
+        color: white;
+        font-size: 40px;
+        text-align: center;
+    }
+
+    .caja madre {
+        display:inline-flex;
+    }
+    .caja hija1 {
+        width: 25%;
+        height: 100px;
+        background-color: green;
+    }
+    .caja hija2 {
+        width: 25%;
+        height: 100px;
+        background-color: blue;
+    }
+    .caja hija3 {
+        width: 25%;
+        height: 100px;
+        background-color: orange;
+    }
+    .caja hija4 {
+        width: 25%;
+        height: 100px;
+        background-color:brown ;
+    }
